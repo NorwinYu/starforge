@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>铸星</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="ui"></div>
+    <!-- The loading card is up before any script has run, so a scene change never shows a blank page. -->
+    <div id="boot" class="on">
+      <div class="boot-mark">铸星</div>
+      <div class="boot-text">载入中</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

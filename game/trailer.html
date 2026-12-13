@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>铸星 · 宣传片</title>
+    <meta name="description" content="铸星（starforge）：浏览器里的开放世界进化动作游戏。打倒强敌，熔进身体，变得更强。" />
+    <meta property="og:title" content="铸星 · 宣传片" />
+    <meta property="og:description" content="浏览器里的开放世界进化动作游戏：打倒强敌 → 熔进身体 → 变得更强 → 能去更大的地方。" />
+    <meta property="og:image" content="./trailer/title.jpg" />
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        --amber: #ffb000;
+        --amber-soft: #ffd27a;
+        --cyan: #7fd3ec;
+        --ink: #eaf3f8;
+        --text: #c6d3dc;
+        --mute: #8b9dab;
+        --line: rgba(150, 200, 225, 0.16);
+        --sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: #05070a;
+        color: var(--text);
+        font: 16px/1.65 var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      body {
+        background:
+          radial-gradient(1200px 700px at 50% -10%, rgba(60, 130, 170, 0.22), transparent 70%),
+          linear-gradient(180deg, #070a10, #05070a 40%);
+        min-height: 100vh;
+      }
+      a {
+        color: var(--cyan);
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 6px 18px;
+        margin-bottom: 28px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 44px;
+        letter-spacing: 0.22em;
+        font-weight: 600;
+        color: var(--ink);
+        text-shadow: 0 0 40px rgba(255, 176, 0, 0.25);
+      }
+      .code {
+        color: var(--mute);
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        font-size: 13px;
+      }
+      .lede {
+        margin: 0 0 26px;
+        max-width: 46em;
+        color: var(--text);
+      }
+      .lede strong {
+        color: var(--amber-soft);
+        font-weight: 600;
+      }
+      .player {
+        position: relative;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        overflow: hidden;
+        background: #000;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+      }
+      .player video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+      .caption {
+        margin: 10px 2px 0;
+        font-size: 13px;
+        color: var(--mute);
+      }
+      .cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 26px 0 8px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 22px;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        text-decoration: none;
+        color: var(--ink);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        background: rgba(20, 30, 42, 0.6);
+        transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      }
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: rgba(255, 176, 0, 0.55);
+        background: rgba(38, 30, 12, 0.55);
+      }
+      .btn.primary {
+        border-color: rgba(255, 176, 0, 0.6);
+        background: linear-gradient(180deg, rgba(255, 176, 0, 0.22), rgba(255, 176, 0, 0.08));
+        color: #ffe6b8;
+      }
+      .note {
+        font-size: 13px;
+        color: var(--dim, #5e6e7a);
+        margin: 4px 0 40px;
+      }
+      .shots {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+        margin-top: 8px;
+      }
+      figure {
+        margin: 0;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+        background: rgba(12, 18, 26, 0.7);
+      }
+      figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+      figcaption {
+        padding: 9px 12px;
+        font-size: 13px;
+        color: var(--mute);
+        border-top: 1px solid var(--line);
+      }
+      h2 {
+        margin: 48px 0 14px;
+        font-size: 18px;
+        letter-spacing: 0.16em;
+        color: var(--ink);
+        font-weight: 600;
+      }
+      h2::before {
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        margin-right: 10px;
+        vertical-align: middle;
+        background: var(--amber);
+        transform: rotate(45deg);
+      }
+      footer {
+        margin-top: 56px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: #5e6e7a;
+      }
+      footer a {
+        color: var(--mute);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>铸星</h1>
+        <span class="code">starforge</span>
+      </header>
+
+      <p class="lede">
+        一款运行在浏览器里的开放世界进化动作游戏。主角重生到一颗被晶化星兽占据的冰封殖民星，从一座据点起步，
+        把打倒的强敌熔进身体，一步步夺回母星、升入轨道、走向恒星系。<br />
+        核心循环只有一句：<strong>打倒强敌 → 熔进身体 → 变得更强 → 能去更大的地方。</strong>
+      </p>
+
+      <div class="player">
+        <video controls preload="none" playsinline poster="./trailer/poster.jpg">
+          <source src="./trailer/starforge-trailer.mp4" type="video/mp4" />
+          你的浏览器不支持内嵌视频，可以直接下载：<a href="./trailer/starforge-trailer.mp4">starforge-trailer.mp4</a>
+        </video>
+      </div>
+      <p class="caption">宣传片 136.8 秒、25 个镜头，全部由游戏内实时画面抓取，没有外部素材。</p>
+
+      <div class="cta">
+        <a class="btn primary" href="./">开始游戏 →</a>
+        <a class="btn" href="./?arena=orbit">轨道战场</a>
+        <a class="btn" href="./?skip=1">跳过开场</a>
+      </div>
+      <p class="note">需要支持 WebGPU 的浏览器（Chrome 113 及以上）；不支持时自动回退 WebGL2，也可以在地址后加 <code>?backend=webgl</code> 强制回退。</p>
+
+      <h2>画面</h2>
+      <div class="shots">
+        <figure>
+          <img src="./trailer/title.jpg" alt="标题画面：据点核心、远处的巨构与天上的环状巨行星" loading="lazy" />
+          <figcaption>标题画面：据点核心、远处的巨构与天上的环状巨行星</figcaption>
+        </figure>
+        <figure>
+          <img src="./trailer/hero.jpg" alt="机甲、据点与头顶的环状巨行星" loading="lazy" />
+          <figcaption>机甲、据点与头顶的环状巨行星</figcaption>
+        </figure>
+        <figure>
+          <img src="./trailer/boss.jpg" alt="霜脊首领战：冰甲、霜爆圈与潮水" loading="lazy" />
+          <figcaption>霜脊首领战：冰甲、霜爆圈与潮水</figcaption>
+        </figure>
+        <figure>
+          <img src="./trailer/aurora.jpg" alt="极光夜：视野收窄、星术冷却变快" loading="lazy" />
+          <figcaption>极光夜：视野收窄、星术冷却变快，也会有夜袭</figcaption>
+        </figure>
+        <figure>
+          <img src="./trailer/planet.jpg" alt="镜头拉到轨道：十二座地脉井的光柱直入太空" loading="lazy" />
+          <figcaption>镜头拉到轨道：十二座地脉井的光柱直入太空</figcaption>
+        </figure>
+        <figure>
+          <img src="./trailer/fleet.jpg" alt="轨道舰队：从轨道俯视战场" loading="lazy" />
+          <figcaption>轨道舰队：从轨道俯视战场，可下令对地打击</figcaption>
+        </figure>
+      </div>
+
+      <footer>
+        截图与宣传片都是游戏自身渲染的画面。代码以 MIT 许可发布，源码与文档在
+        <a href="https://github.com/NorwinYu/starforge">GitHub</a>。
+      </footer>
+    </div>
+  </body>
+</html>

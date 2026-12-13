@@ -1,0 +1,47 @@
+{
+  "name": "starforge",
+  "version": "0.1.0",
+  "description": "铸星：运行在浏览器里的开放世界进化动作游戏，TypeScript + Three.js，WebGPU 优先、WebGL2 兜底。",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://norwinyu.github.io/starforge/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NorwinYu/starforge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NorwinYu/starforge/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "smoke": "npm run build && node tools/check/smoke-dist.mjs",
+    "trailer:capture": "node tools/trailer/capture.mjs",
+    "trailer:score": "node tools/trailer/audio.mjs",
+    "trailer:encode": "node tools/trailer/encode.mjs --check",
+    "trailer": "npm run trailer:capture && npm run trailer:score && npm run trailer:encode",
+    "assets": "node tools/assets/build.mjs",
+    "assets:check": "node tools/assets/build.mjs --check",
+    "check": "npm run typecheck && npm run test && npm run check:repo && npm run assets:check",
+    "check:repo": "node tools/check/repo.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
